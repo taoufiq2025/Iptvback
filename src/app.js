@@ -6,6 +6,7 @@ const { globalErrorHandler, notFound } = require('./utils/errorHandler');
 const dotenv = require('dotenv');
 const routes = require('./routes/index');
 
+
 dotenv.config();
 const app = express();
 
