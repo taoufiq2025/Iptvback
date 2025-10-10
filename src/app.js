@@ -14,7 +14,7 @@ const app = express();
 const allowedOrigins = [
     'http://localhost:3000',
     'http://127.0.0.1:3000',
-    'http://103.174.51.135:5678',
+    'http://103.174.51.135:3005',
     'https://iptv-bd.netlify.app'
 ];
 
@@ -41,7 +41,7 @@ app.use(cors({
         'http://localhost:3000',
         'http://127.0.0.1:3000',
         'https://iptv-bd.netlify.app',
-        'http://103.174.51.135:5678',
+        'http://103.174.51.135:3005',
         'https://monowartv.netlify.app',
     ],
     credentials: true
